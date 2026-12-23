@@ -6,5 +6,5 @@ Design study for a plant producing 150 tons of phenol per day from cumene:
 
 - material balance
 - energy balance
-- design of the acidifier and the acetone column
+- design of the acidifier and the phenol column
 - cost estimate
